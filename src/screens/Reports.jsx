@@ -15,7 +15,7 @@ export default function Reports() {
   function exportCsv() {
     if (!report) return;
     const rows = [
-      ['Blood Type', 'Units', 'Capacity', 'Fill %', 'Expiring Soon', 'Risk Level', 'Risk Score'],
+      ['Blood Type', 'Units', 'Capacity', 'Fill %', 'Expiring ', 'Risk Level', 'Risk Score'],
       ...report.analysis.bloodAnalysis.map((b) => [
         b.blood_type,
         b.units,

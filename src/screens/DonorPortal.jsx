@@ -69,7 +69,7 @@ export default function DonorPortal({ onNavigate }) {
           notes: 'Donor self-portal donation check-in',
         }),
       });
-      setNotice('Thank you! Your 1-unit donation has been recorded in MySQL.');
+      setNotice('Thank you! Your 1-unit donation has been recorded.');
       await loadProfile();
     } catch (err) {
       setError(err.message);
