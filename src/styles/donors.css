@@ -1,0 +1,14 @@
+.s3 table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.s3 th, .s3 td {
+  border: 1px solid #374151;
+  padding: 10px;
+  text-align: left;
+}
+
+.s3 th {
+  background: #1f2937;
+}

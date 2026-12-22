@@ -1,0 +1,171 @@
+.s5 .card {
+  margin-bottom: 15px;
+}
+
+.s5 h3 {
+  color: #3b82f6;
+}
+
+/* ── Campaign Share & Poster Studio Modal ─────────────────────────────────── */
+
+dialog.modal-dialog.modal-dialog-wide {
+  max-inline-size: min(940px, calc(100dvw - 2rem));
+  max-block-size: calc(100dvh - 2rem);
+  overflow-y: auto;
+}
+
+.share-tabs {
+  display: flex;
+  gap: 0.5rem;
+  border-block-end: 1px solid var(--border-color);
+  padding-block-end: 0.75rem;
+}
+
+.share-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-elevated);
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.share-tab.is-active {
+  background: var(--brand-solid);
+  border-color: var(--brand-solid);
+  color: #ffffff;
+}
+
+.share-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.share-meta-tagline {
+  grid-column: 1 / -1;
+}
+
+.share-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.format-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.share-textarea {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.share-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.poster-studio {
+  display: grid;
+  grid-template-columns: 270px minmax(0, 1fr);
+  gap: 1.15rem;
+  align-items: start;
+}
+
+.poster-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.poster-section-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.template-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.55rem;
+}
+
+.template-card {
+  text-align: left;
+  padding: 0.65rem 0.75rem;
+  border-radius: 12px;
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-elevated);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.template-card.is-selected {
+  border-color: var(--brand-solid);
+  box-shadow: 0 0 0 2px rgba(225, 29, 72, 0.2);
+}
+
+.template-swatches {
+  display: flex;
+  gap: 0.3rem;
+  margin-bottom: 0.15rem;
+}
+
+.template-swatches span {
+  inline-size: 18px;
+  block-size: 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.2);
+}
+
+.template-name {
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--text-primary);
+}
+
+.template-desc {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.poster-preview-wrap {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 0.85rem;
+  display: grid;
+  place-items: center;
+}
+
+.poster-canvas {
+  width: 100%;
+  max-width: 390px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 12px 32px -8px rgba(2, 6, 23, 0.35);
+}
+
+@media (max-width: 720px) {
+  .share-meta-grid,
+  .poster-studio {
+    grid-template-columns: 1fr;
+  }
+}
